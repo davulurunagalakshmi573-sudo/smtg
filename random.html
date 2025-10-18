@@ -4,8 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        p {
+            background-color:powderblue;
+        }
+    </style>
 </head>
 <body>
+    <p>Random password is:<span id="show"></span></p>
     <button onclick="generate()">generate password</button>
     <script>
         function generate(){
@@ -19,8 +25,10 @@
             var randomcharacter=passwordlist.charAt(randomnumber)
             password.push(randomcharacter)
         }
+
         password=password.join("")
         console.log(password)
+        document.getElementById("show").innerHTML=password
     }
     </script>
 </body>
